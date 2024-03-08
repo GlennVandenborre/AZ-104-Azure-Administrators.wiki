@@ -1,7 +1,5 @@
 _Introduction text_
 
-![image](https://github.com/GlennVandenborre/AZ-104-Azure-Administrators/assets/151048176/84c71dfd-099d-4d92-b714-f95ee830b52d)
-
 We'll discuss following chapters
 
 # 1. Identities & Governance in Azure
