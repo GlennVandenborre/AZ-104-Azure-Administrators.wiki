@@ -12,6 +12,6 @@ Course Content:
 ### 1.7 Secure Azure resources with Azure RBAC
 ### 1.8 MS Entra Self-service password reset
 ## 2. Implement & manage storage in Azure
-## 3. Deploy & manage Azure Compute resources
+## [3. Deploy & manage Azure Compute resources](https://github.com/GlennVandenborre/AZ-104-Azure-Administrators/wiki/3.-Deploy-&-manage-Azure-Compute-resources)
 ## 4. Virtual networks configuration and management
 ## 5. Monitor & Backup Azure resources
