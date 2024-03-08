@@ -1,6 +1,6 @@
 You can find the course Blueprint here: https://aka.ms/AZ-104Blueprint
 
-Course Content:
+Chapters:
 
 ### 1. Identities & Governance in Azure
 ### 2. Implement & manage storage in Azure
