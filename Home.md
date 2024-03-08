@@ -1,5 +1,4 @@
-_Introduction text_
-
+Course Bluebrint to be found here: https://aka.ms/AZ-104Blueprint
 We'll discuss following chapters
 
 ## 1. Identities & Governance in Azure
