@@ -1,5 +1,3 @@
-You can find the course Blueprint here: https://aka.ms/AZ-104Blueprint
-
 > **Chapters**
 
 ### [1. Identities & Governance in Azure](https://github.com/GlennVandenborre/AZ-104-Azure-Administrators/wiki/1.-Identities-&-Governance-in-Azure)
